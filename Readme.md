@@ -1,5 +1,8 @@
 # LoggingToPostgres
 
+[![](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fatacan%2Fpostgres-for-swift-log%2Fbadge%3Ftype%3Dswift-versions)](https://swiftpackageindex.com/atacan/postgres-for-swift-log)
+[![](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Fatacan%2Fpostgres-for-swift-log%2Fbadge%3Ftype%3Dplatforms)](https://swiftpackageindex.com/atacan/postgres-for-swift-log)
+
 [![Swift](https://img.shields.io/badge/Swift-6.1+-orange.svg)](https://swift.org)
 [![SwiftLog](https://img.shields.io/badge/SwiftLog-1.5+-blue.svg)](https://github.com/apple/swift-log)
 [![PostgresNIO](https://img.shields.io/badge/PostgresNIO-1.25+-green.svg)](https://github.com/vapor/postgres-nio)
